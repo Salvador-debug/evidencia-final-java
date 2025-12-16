@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gestor de Proyectos</title>
+</head>
+<body>
+<h1>Gestor de Proyectos</h1>
+<p>Servidor activo</p>
+</body>
+</html>
+package com.gestorproyectos.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class ViewController {
+
+    // Este método maneja las solicitudes HTTP GET a la raíz de la aplicación ("/")
+    @GetMapping("/")
+    public String index() {
+        return "index";  // Devuelve el nombre de la vista (index.html)
+    }
+}

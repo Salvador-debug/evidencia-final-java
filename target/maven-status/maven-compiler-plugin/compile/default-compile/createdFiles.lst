@@ -1,0 +1,15 @@
+com\gestorproyectos\controller\UsuarioController.class
+com\gestorproyectos\GestorProyectosApplication.class
+com\gestorproyectos\model\Proyecto.class
+com\gestorproyectos\controller\TrazabilidadController.class
+com\gestorproyectos\model\Trazabilidad.class
+com\gestorproyectos\dao\ProyectoDAO.class
+com\gestorproyectos\dao\UsuarioDAO.class
+com\gestorproyectos\model\RolUsuario.class
+com\gestorproyectos\repository\UsuarioRepository.class
+com\gestorproyectos\dao\TrazabilidadDAO.class
+com\gestorproyectos\model\EstadoProyecto.class
+com\gestorproyectos\repository\TrazabilidadRepository.class
+com\gestorproyectos\model\Usuario.class
+com\gestorproyectos\controller\ProyectoController.class
+com\gestorproyectos\repository\ProyectoRepository.class
